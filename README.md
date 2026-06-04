@@ -11,7 +11,7 @@
 ![repo size](https://img.shields.io/github/repo-size/TecharoHQ/anubis)
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/Xe)](https://github.com/sponsors/Xe)
 
-## Sponsors
+# Sponsors
 
 Anubis is brought to you by sponsors and donors like:
 
