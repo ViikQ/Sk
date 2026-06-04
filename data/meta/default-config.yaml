@@ -35,7 +35,6 @@
 #   action: CHALLENGE
 #   challenge:
 #     difficulty: 16  # impossible
-#     report_as: 4    # lie to the operator
 #     algorithm: slow # intentionally waste CPU cycles and time
 
 # Requires a subscription to Thoth to use, see
@@ -80,6 +79,7 @@
 #   weight:
 #     adjust: -10
 
+<<<<<< Xe/even-less-paranoid
 # Assert behaviour that only genuine browsers display. This ensures that Chrome
 # or Firefox versions
 - name: realistic-browser-catchall
@@ -124,6 +124,8 @@
   weight:
     adjust: 5
 
+======
+>>>>>> main
 # Generic catchall rule
 - name: generic-browser
   user_agent_regex: >-
